@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dalington Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="banner" class="hidden"><b>Announcement</b><span id="bannerText"></span><small id="bannerBy"></small></div>
+<div id="toast" class="hidden"></div>
+
+<div id="app" class="hidden">
+  <div class="win">
+    <aside>
+      <div class="brand">Staff menu<span id="rank"></span></div>
+      <nav id="nav">
+        <button data-tab="players" class="on">Players</button>
+        <button data-tab="self">Yourself</button>
+        <button data-tab="vehicles">Vehicles</button>
+        <button data-tab="teleport">Teleport</button>
+        <button data-tab="bans">Bans</button>
+        <button data-tab="server">Server</button>
+      </nav>
+      <div class="credit"><b>Dalington Script</b><br>discord.com/users/930243127812431873</div>
+      <button id="closeBtn" class="closebtn">Close</button>
+    </aside>
+
+    <main>
+      <section id="tab-players" class="tab">
+        <div class="split">
+          <div class="listcol">
+            <input id="q" type="search" placeholder="Search by name or ID">
+            <div id="plist" class="plist"></div>
+          </div>
+          <div id="pdetail" class="detail"></div>
+        </div>
+      </section>
+
+      <section id="tab-self" class="tab hidden">
+        <h2>Yourself</h2>
+        <div class="cards" id="selfBtns"></div>
+      </section>
+
+      <section id="tab-vehicles" class="tab hidden">
+        <h2>Vehicles</h2>
+        <div class="field">
+          <label for="vmodel">Spawn by model name</label>
+          <div class="row"><input id="vmodel" placeholder="adder, sultan, buzzard2 ..."><button class="primary" data-vspawn>Spawn</button></div>
+          <div class="chips" id="vfav"></div>
+        </div>
+        <div class="field">
+          <label>Your current vehicle (or the nearest one)</label>
+          <div class="cards" id="vact"></div>
+        </div>
+      </section>
+
+      <section id="tab-teleport" class="tab hidden">
+        <h2>Teleport</h2>
+        <div class="field"><button class="primary" data-tp="waypoint">Go to map waypoint</button></div>
+        <div class="field">
+          <label>Coordinates</label>
+          <div class="row coords">
+            <input id="tx" placeholder="X"><input id="ty" placeholder="Y"><input id="tz" placeholder="Z">
+            <button data-tp="go">Teleport</button>
+          </div>
+          <div class="row"><button data-tp="mine">Fill with my position</button><button data-tp="copy">Copy my position</button></div>
+        </div>
+        <div class="field"><label>Presets</label><div class="chips" id="tpPresets"></div></div>
+      </section>
+
+      <section id="tab-bans" class="tab hidden">
+        <div class="row between"><h2>Ban list</h2><button data-bans="refresh">Refresh</button></div>
+        <input id="bq" type="search" placeholder="Search name, reason or ban ID">
+        <div id="blist" class="blist"></div>
+      </section>
+
+      <section id="tab-server" class="tab hidden">
+        <h2>Server</h2>
+        <div class="field">
+          <label for="ann">Announcement to every player</label>
+          <textarea id="ann" rows="3" maxlength="300" placeholder="Server restart in 10 minutes..."></textarea>
+          <div class="row"><button class="primary" data-server="announce">Send announcement</button></div>
+        </div>
+        <p class="sub" id="onlineInfo"></p>
+      </section>
+    </main>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
