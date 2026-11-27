@@ -1,6 +1,12 @@
 # Dalington Admin: staff menu
 
-Made by **Dalington Script** · Discord: https://discord.com/users/930243127812431873
+Made by: Dalington Script
+
+Discord:<a href="https://discord.com/users/930243127812431873">
+  <img src="https://img.shields.io/badge/DISCORD-Contact%20Developer-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Contact Dalington Script on Discord">
+</a>
+
+<br><br>
 
 Noclip, spectate, teleport, kick/ban with reasons, vehicle spawning and player management in one NUI menu.
 Works on **ESX, QBCore, Qbox and standalone**. No database or other dependency is required.
